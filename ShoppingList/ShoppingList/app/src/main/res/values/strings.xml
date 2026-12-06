@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Bevásárlólista</string>
+    <string name="new_item">Új tétel</string>
+    <string name="edit_item">Tétel módosítása</string>
+    <string name="name">Név</string>
+    <string name="description">Leírás</string>
+    <string name="price">Ár (Ft)</string>
+    <string name="category">Kategória</string>
+    <string name="bought">Megvéve</string>
+    <string name="save">Mentés</string>
+    <string name="cancel">Mégse</string>
+    <string name="delete">Törlés</string>
+    <string name="edit">Módosítás</string>
+    <string name="add">Hozzáadás</string>
+    <string name="delete_all">Összes törlése</string>
+    <string name="empty_list">A lista üres. Új tételt a + gombbal adhatsz hozzá.</string>
+    <string name="error_empty_name">A név megadása kötelező</string>
+    <string name="confirm_delete">Biztosan törlöd: %1$s?</string>
+    <string name="confirm_delete_all">Biztosan törlöd az összes tételt?</string>
+    <string name="price_format">%1$d Ft</string>
+
+    <string-array name="categories">
+        <item>Élelmiszer</item>
+        <item>Ital</item>
+        <item>Háztartás</item>
+        <item>Egyéb</item>
+    </string-array>
+</resources>
