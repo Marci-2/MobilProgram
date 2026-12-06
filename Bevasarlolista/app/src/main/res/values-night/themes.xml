@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Bevasarlo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kek_200</item>
+        <item name="colorPrimaryVariant">@color/kek_800</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/narancs_300</item>
+        <item name="colorSecondaryVariant">@color/narancs_300</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+</resources>

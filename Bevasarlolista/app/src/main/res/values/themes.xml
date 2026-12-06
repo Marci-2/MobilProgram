@@ -1,0 +1,11 @@
+<resources>
+    <!-- NoActionBar: a toolbar a layoutban van, így edge-to-edge módban mi kezeljük a status bar helyét. -->
+    <style name="Theme.Bevasarlo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kek_600</item>
+        <item name="colorPrimaryVariant">@color/kek_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/narancs_600</item>
+        <item name="colorSecondaryVariant">@color/narancs_300</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+</resources>

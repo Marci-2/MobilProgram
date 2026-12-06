@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kek_200">#FF90CAF9</color>
+    <color name="kek_600">#FF1E88E5</color>
+    <color name="kek_800">#FF1565C0</color>
+    <color name="narancs_300">#FFFFB74D</color>
+    <color name="narancs_600">#FFFB8C00</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Kártyák és szövegek (a values-night mappában sötét változat) -->
+    <color name="kartya">#FFFFFFFF</color>
+    <color name="kartya_tullepes">#FFFFEBEE</color>
+    <color name="figyelmeztetes">#FFC62828</color>
+    <color name="szoveg_masodlagos">#FF616161</color>
+    <color name="ikon_hatter">#FF1E88E5</color>
+</resources>

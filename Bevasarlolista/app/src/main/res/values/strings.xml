@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Bevásárlólista</string>
+
+    <!-- Főképernyő -->
+    <string name="uj_lista">Új lista</string>
+    <string name="lista_szerkesztese">Lista szerkesztése</string>
+    <string name="lista_torlese">Lista törlése</string>
+    <string name="lista_torles_kerdes">Biztosan törlöd a(z) „%1$s” listát? A hozzá tartozó %2$d tétel is törlődik.</string>
+    <string name="nincs_lista">Még nincs bevásárlólistád.\nA + gombbal hozhatsz létre egyet.</string>
+    <string name="bolt_datum">%1$s · %2$s</string>
+    <string name="megvett_allapot">%1$d / %2$d megvéve</string>
+    <string name="osszeg_keret">%1$s / %2$s</string>
+    <string name="keret_tullepve">A keretet %1$s-tal túllépi!</string>
+
+    <!-- Tételek képernyő -->
+    <string name="uj_tetel">Új tétel</string>
+    <string name="tetel_szerkesztese">Tétel szerkesztése</string>
+    <string name="nincs_tetel">A lista üres.\nA + gombbal adhatsz hozzá tételt.</string>
+    <string name="tetel_reszletek">%1$d db × %2$s · %3$s</string>
+    <string name="osszesen">Összesen: %1$s</string>
+    <string name="megvett_ertek">Megvéve: %1$d / %2$d tétel (%3$s)</string>
+    <string name="nincs_keret">Nincs megadva költségkeret</string>
+    <string name="keretbol_marad">A %2$s keretből még %1$s maradt</string>
+    <string name="tetel_torolve">„%1$s” törölve</string>
+    <string name="visszavonas">Visszavonás</string>
+    <string name="megvettek_torlese">Megvettek törlése</string>
+    <string name="megvettek_torlese_kerdes">Törlöd a listáról az összes megvett tételt?</string>
+
+    <!-- Űrlapok -->
+    <string name="nev">Név</string>
+    <string name="bolt">Bolt (nem kötelező)</string>
+    <string name="keret">Költségkeret, Ft (nem kötelező)</string>
+    <string name="mennyiseg">Mennyiség (db)</string>
+    <string name="egysegar">Egységár (Ft)</string>
+    <string name="kategoria">Kategória</string>
+    <string name="megveve">Megvéve</string>
+    <string name="hiba_kotelezo">Kötelező mező</string>
+    <string name="hiba_mennyiseg">Legalább 1 legyen</string>
+
+    <!-- Gombok -->
+    <string name="mentes">Mentés</string>
+    <string name="megse">Mégse</string>
+    <string name="torles">Törlés</string>
+    <string name="szerkesztes">Szerkesztés</string>
+
+    <!-- Kategóriák -->
+    <string name="kat_elelmiszer">Élelmiszer</string>
+    <string name="kat_ital">Ital</string>
+    <string name="kat_haztartas">Háztartás</string>
+    <string name="kat_tisztalkodas">Tisztálkodás</string>
+    <string name="kat_egyeb">Egyéb</string>
+</resources>
