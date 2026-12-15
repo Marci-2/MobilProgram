@@ -1,9 +1,11 @@
 <resources>
-    <style name="Theme.ShoppingList" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
-        <item name="colorPrimary">#2E7D32</item>
-        <item name="colorPrimaryVariant">#1B5E20</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
-        <item name="colorSecondary">#FF8F00</item>
-        <item name="colorOnSecondary">#000000</item>
+    <!-- NoActionBar: a toolbar a layoutban van, így edge-to-edge módban mi kezeljük a status bar helyét. -->
+    <style name="Theme.ShoppingList" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_600</item>
+        <item name="colorPrimaryVariant">@color/blue_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange_600</item>
+        <item name="colorSecondaryVariant">@color/orange_300</item>
+        <item name="colorOnSecondary">@color/black</item>
     </style>
 </resources>

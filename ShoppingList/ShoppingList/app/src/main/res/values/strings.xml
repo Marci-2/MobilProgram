@@ -1,28 +1,52 @@
 <resources>
     <string name="app_name">Bevásárlólista</string>
+
+    <!-- Főképernyő -->
+    <string name="new_list">Új lista</string>
+    <string name="edit_list">Lista szerkesztése</string>
+    <string name="delete_list">Lista törlése</string>
+    <string name="delete_list_question">Biztosan törlöd a(z) „%1$s” listát? A hozzá tartozó %2$d tétel is törlődik.</string>
+    <string name="no_lists">Még nincs bevásárlólistád.\nA + gombbal hozhatsz létre egyet.</string>
+    <string name="store_date">%1$s · %2$s</string>
+    <string name="purchased_status">%1$d / %2$d megvéve</string>
+    <string name="total_budget">%1$s / %2$s</string>
+    <string name="budget_exceeded">A keretet %1$s-tal túllépi!</string>
+
+    <!-- Tételek képernyő -->
     <string name="new_item">Új tétel</string>
-    <string name="edit_item">Tétel módosítása</string>
+    <string name="edit_item">Tétel szerkesztése</string>
+    <string name="no_items">A lista üres.\nA + gombbal adhatsz hozzá tételt.</string>
+    <string name="item_details">%1$d db × %2$s · %3$s</string>
+    <string name="total_sum">Összesen: %1$s</string>
+    <string name="purchased_value">Megvéve: %1$d / %2$d tétel (%3$s)</string>
+    <string name="no_budget">Nincs megadva költségkeret</string>
+    <string name="budget_remaining">A %2$s keretből még %1$s maradt</string>
+    <string name="item_deleted">„%1$s” törölve</string>
+    <string name="undo">Visszavonás</string>
+    <string name="delete_purchased">Megvettek törlése</string>
+    <string name="delete_purchased_question">Törlöd a listáról az összes megvett tételt?</string>
+
+    <!-- Űrlapok -->
     <string name="name">Név</string>
-    <string name="description">Leírás</string>
-    <string name="price">Ár (Ft)</string>
+    <string name="store">Bolt (nem kötelező)</string>
+    <string name="budget">Költségkeret, Ft (nem kötelező)</string>
+    <string name="quantity">Mennyiség (db)</string>
+    <string name="unit_price">Egységár (Ft)</string>
     <string name="category">Kategória</string>
-    <string name="bought">Megvéve</string>
+    <string name="purchased">Megvéve</string>
+    <string name="error_required">Kötelező mező</string>
+    <string name="error_quantity">Legalább 1 legyen</string>
+
+    <!-- Gombok -->
     <string name="save">Mentés</string>
     <string name="cancel">Mégse</string>
     <string name="delete">Törlés</string>
-    <string name="edit">Módosítás</string>
-    <string name="add">Hozzáadás</string>
-    <string name="delete_all">Összes törlése</string>
-    <string name="empty_list">A lista üres. Új tételt a + gombbal adhatsz hozzá.</string>
-    <string name="error_empty_name">A név megadása kötelező</string>
-    <string name="confirm_delete">Biztosan törlöd: %1$s?</string>
-    <string name="confirm_delete_all">Biztosan törlöd az összes tételt?</string>
-    <string name="price_format">%1$d Ft</string>
+    <string name="edit">Szerkesztés</string>
 
-    <string-array name="categories">
-        <item>Élelmiszer</item>
-        <item>Ital</item>
-        <item>Háztartás</item>
-        <item>Egyéb</item>
-    </string-array>
+    <!-- Kategóriák -->
+    <string name="cat_food">Élelmiszer</string>
+    <string name="cat_drink">Ital</string>
+    <string name="cat_household">Háztartás</string>
+    <string name="cat_toiletries">Tisztálkodás</string>
+    <string name="cat_other">Egyéb</string>
 </resources>
